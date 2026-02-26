@@ -1,0 +1,13 @@
+com\dev\controlador\CarritoControlador.class
+com\dev\jt\JakartaRestConfiguration.class
+com\dev\jt\resources\JakartaEE8Resource.class
+com\dev\jt\config\Test.class
+com\dev\jt\modelo\dao\ClienteDAO.class
+com\dev\jt\modelo\dao\ProductoDAO.class
+com\dev\jt\modelo\Cliente.class
+com\dev\controlador\ClienteControlador.class
+com\dev\jt\config\Conexion.class
+com\dev\jt\modelo\Producto.class
+com\dev\controlador\util\Carrito.class
+com\dev\jt\modelo\DetallePedido.class
+com\dev\jt\app\AppInitializer.class

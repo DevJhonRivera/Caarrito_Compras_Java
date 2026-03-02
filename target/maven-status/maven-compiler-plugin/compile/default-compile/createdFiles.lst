@@ -8,6 +8,8 @@ com\dev\jt\modelo\Cliente.class
 com\dev\controlador\ClienteControlador.class
 com\dev\jt\config\Conexion.class
 com\dev\jt\modelo\Producto.class
+com\dev\controlador\AuthControlador.class
 com\dev\controlador\util\Carrito.class
+com\dev\jt\modelo\dao\AuthDAO.class
 com\dev\jt\modelo\DetallePedido.class
 com\dev\jt\app\AppInitializer.class
